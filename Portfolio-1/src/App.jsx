@@ -130,7 +130,6 @@ function App() {
               <p className="timeline-date">Sep 2023 – Dec 2026 (expected)</p>
             </div>
             <ul>
-              <li>Co-operative Education Program.</li>
               <li>Coursework: data structures, databases, software engineering, systems analysis, computer graphics, game development.</li>
             </ul>
           </div>
